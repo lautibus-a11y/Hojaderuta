@@ -1899,7 +1899,27 @@ function generateHtmlPage(prop, slug, pdfContent) {
             <div class="req-check">✓</div>
             <div>
               <strong>Actualización del Alquiler</strong>
-              <span>Actualización semestral mediante índice IPC, contemplando un mínimo del 12 %, según condiciones contractuales acordadas.</span>
+              <span>Actualización semestral mediante índice IPC, contemplando un mínimo del 12 %, según las condiciones contractuales acordadas.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloque Destacado: Actualización del Alquiler -->
+      <div class="requisitos-card glass-panel">
+        <div class="card-section-header">
+          <div class="badge-icon">📈</div>
+          <div>
+            <h2>Actualización del Alquiler</h2>
+            <p>Modalidad de ajuste pactada para la vigencia del contrato.</p>
+          </div>
+        </div>
+        <div class="requisitos-grid">
+          <div class="req-item" style="grid-column: 1 / -1;">
+            <div class="req-check">✓</div>
+            <div>
+              <strong>ACTUALIZACIÓN DEL ALQUILER:</strong>
+              <span>Actualización semestral mediante índice IPC, contemplando un mínimo del 12 %, según las condiciones contractuales acordadas.</span>
             </div>
           </div>
         </div>
