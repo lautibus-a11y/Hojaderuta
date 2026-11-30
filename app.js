@@ -13,6 +13,45 @@ const WPP_ICON_SVG = `<svg width="17" height="17" viewBox="0 0 24 24" fill="curr
 
 const DEFAULT_PROPIEDADES = [
   {
+    "id": 50,
+    "nombre": "Casa de Campo en Alquiler con Pileta – Gorostiaga",
+    "tipo": "Casa Quinta",
+    "precio": 1300000,
+    "ubicacion": "20 de Junio",
+    "direccion": "Av. José B. Gorostiaga, 20 de Junio, La Matanza",
+    "superficie": "5.000 m²",
+    "estado": "Muy Bueno",
+    "habitaciones": 3,
+    "banos": 1,
+    "imagenes": [
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_13_PORTADA.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_01_1.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_02_2.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_03_3.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_04_4.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_05_5.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_06_6.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_07_7.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_08_8.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_09_9.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_10_10.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_11_11.jpg",
+      "assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_12_12.jpg"
+    ],
+    "video": "",
+    "potencial_inversion": "CASA DE CAMPO EN ALQUILER CON PILETA – 20 DE JUNIO\nIDEAL PARA VIVIENDA PERMANENTE\n\nUBICACIÓN:\nAv. José B. Gorostiaga, 20 de Junio, partido de La Matanza.\n\nDESCRIPCIÓN DE LA PROPIEDAD:\n\nExcelente casa de campo ubicada en un entorno natural, ideal para quienes buscan tranquilidad, amplitud y contacto con la naturaleza, sin renunciar a las comodidades de una vivienda permanente.\n\nLa propiedad se desarrolla sobre un amplio terreno de aproximadamente 5.000 m², con añosa arboleda, espacios parquizados y cerco perimetral.\n\nCARACTERÍSTICAS DEL EXTERIOR:\n\n- Terreno de aproximadamente 5.000 m².\n- Añosos árboles que brindan sombra y frescura.\n- Jardín parquizado.\n- Cerco perimetral de alambre de cinco hilos.\n- Acceso por calle de tierra mejorada, con ingreso mediante tranquera.\n- Piscina tipo tanque australiano de aproximadamente 6 metros de diámetro.\n- Parrilla y horno de barro.\n\nDISTRIBUCIÓN INTERIOR:\n\nAl ingresar a la vivienda nos encontramos con un acogedor hall de entrada, que da paso a los distintos ambientes de la propiedad.\n\nLa casa cuenta con una amplia cocina-comedor integrada, de concepto abierto y excelente iluminación natural. Se destaca su imponente hogar a leña, que aporta calidez y personalidad al ambiente.\n\nDispone de tres dormitorios cómodos y luminosos, pensados para brindar privacidad y tranquilidad.\n\nCompleta la distribución un baño amplio y funcional.\n\nSERVICIOS E INSTALACIONES:\n\n- Gas envasado.\n- Medidor de energía eléctrica individual.\n- Termotanque eléctrico.\n- Hogar a leña.\n\nCONDICIONES DE LOCACIÓN:\n\nDestino: Vivienda permanente.\nDuración del contrato: 2 años.\nPrecio mensual: $1.300.000.\n\nREQUISITOS DE INGRESO:\n\n- Primer mes de alquiler: $1.300.000.\n- Depósito en garantía: $1.300.000.\n- Honorarios inmobiliarios: $1.300.000.\n- Gastos administrativos adicionales, si correspondieran.\n\nTOTAL DE INGRESO: $3.900.000 más gastos administrativos, si los hubiese.\n\nGARANTÍAS:\n\n- Tres recibos de sueldo que, en conjunto, superen el valor mensual del alquiler.\n- Garantía propietaria.\n- Seguro de caución.\n\nACTUALIZACIÓN DEL ALQUILER:\n\nActualización semestral mediante índice IPC, contemplando un mínimo del 12 %, según las condiciones contractuales acordadas.\n\nIVANA MOLINA & ASOCIADOS – BIENES RAÍCES\n\nMatrícula profesional: 1048 CDMDLM.\n\nAVISO SOBRE EL MATERIAL VISUAL:\n\nAlgunas fotografías, imágenes o videos de esta publicación pueden haber sido generados, editados o mejorados mediante herramientas de inteligencia artificial (IA) con fines ilustrativos y de presentación comercial. El material visual es de carácter referencial y puede no representar exactamente las condiciones actuales de la propiedad. Se recomienda verificar las características personalmente durante la visita.",
+    "renta_estimada": "$ 1.300.000 / mes",
+    "destinos": [
+      "Vivienda",
+      "Alquiler"
+    ],
+    "moneda": "ARS",
+    "operacion": "Alquiler",
+    "apto_credito": false,
+    "google_maps": "Av. Jose B. Gorostiaga, 20 de Junio, La Matanza, Provincia de Buenos Aires, Argentina",
+    "slug": "casa-de-campo-gorostiaga-20-de-junio-alquiler"
+  },
+  {
     "id": 1,
     "nombre": "Casa Quinta en Venta – Ejército de los Andes",
     "tipo": "Casa Quinta",
@@ -1793,7 +1832,8 @@ const PROPERTY_SLUG_MAP = {
   46: 'terreno-casa-a-terminar-juana-azurduy-canuelas',
   47: 'casa-lucas-paez-20-de-junio',
   48: 'casa-del-por-venir-4354-pontevedra',
-  49: 'casa-quinta-california-5900-venta'
+  49: 'casa-quinta-california-5900-venta',
+  50: 'casa-de-campo-gorostiaga-20-de-junio-alquiler'
 };
 
 function getPropertySlug(p) {
