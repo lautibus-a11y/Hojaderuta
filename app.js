@@ -13,6 +13,44 @@ const WPP_ICON_SVG = `<svg width="17" height="17" viewBox="0 0 24 24" fill="curr
 
 const DEFAULT_PROPIEDADES = [
   {
+    "id": 52,
+    "nombre": "Local Comercial en Alquiler – Av. Otero 2294",
+    "tipo": "Comercial",
+    "precio": 700000,
+    "ubicacion": "Pontevedra",
+    "direccion": "Avenida Otero 2294, Pontevedra, Partido de Merlo, Provincia de Buenos Aires",
+    "superficie": "Salón 5x7 m (35 m² aprox.) + Depósito",
+    "estado": "Bueno",
+    "habitaciones": 1,
+    "banos": 1,
+    "imagenes": [
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_11_PORTADA_.jpg",
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_01_1.jpg",
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_02_2.jpg",
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_03_3.jpg",
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_04_4.jpg",
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_05_5.jpg",
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_06_6.jpg",
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_07_7.jpg",
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_08_8.jpg",
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_09_9.jpg",
+      "assets/imagenes/pontevedra/Alquiler/AV--Otero/wm_limpia_10_10.jpg"
+    ],
+    "video": "",
+    "potencial_inversion": "LOCAL COMERCIAL EN ALQUILER — PONTEVEDRA, PARTIDO DE MERLO\nUbicación: Avenida Otero 2294, Pontevedra, Partido de Merlo, Provincia de Buenos Aires.\n\nExcelente oportunidad comercial sobre avenida de alto tránsito y gran visibilidad. El inmueble se entrega listo para adaptar a diversos rubros comerciales o profesionales.\n\nCaracterísticas del inmueble:\n• Salón principal de aproximadamente 5 x 7 metros.\n• Cuarto de guardado / depósito.\n• Baño.\n• Destino: Exclusivamente comercial / profesional.\n\nCondiciones de contratación:\n• Valor mensual: $700.000.\n• Plazo del contrato: 24 meses (2 años).\n• Actualización: Cuatrimestral por Índice de Precios al Consumidor (IPC), con un incremento mínimo del 10%.\n\nRequisitos de ingreso:\nMes de adelanto, mes de depósito en garantía, honorarios inmobiliarios, garantía propietaria o seguro de caución o 3 recibos de sueldo (que dupliquen como mínimo el valor del alquiler), informes crediticios/registrales, certificación de firmas en escribanía, seguro contra incendios y responsabilidad civil.\n\nIVANA MOLINA & ASOCIADOS – BIENES RAÍCES\nMatrícula profesional: 1048 CDMDLM.",
+    "renta_estimada": "$ 700.000 / mes",
+    "destinos": [
+      "Comercial",
+      "Profesional",
+      "Alquiler"
+    ],
+    "moneda": "ARS",
+    "operacion": "Alquiler",
+    "apto_credito": false,
+    "google_maps": "Avenida Otero 2294, Pontevedra, Merlo, Provincia de Buenos Aires, Argentina",
+    "slug": "local-comercial-av-otero-2294-pontevedra-alquiler"
+  },
+  {
     "id": 51,
     "nombre": "Departamento 2 Ambientes Amoblado – Canning Center",
     "tipo": "Departamento",
@@ -1867,7 +1905,8 @@ const PROPERTY_SLUG_MAP = {
   48: 'casa-del-por-venir-4354-pontevedra',
   49: 'casa-quinta-california-5900-venta',
   50: 'casa-de-campo-gorostiaga-20-de-junio-alquiler',
-  51: 'depto-2-ambientes-amoblado-canning-center-alquiler'
+  51: 'depto-2-ambientes-amoblado-canning-center-alquiler',
+  52: 'local-comercial-av-otero-2294-pontevedra-alquiler'
 };
 
 function getPropertySlug(p) {
