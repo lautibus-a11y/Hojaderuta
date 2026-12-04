@@ -68,7 +68,8 @@ const SLUG_MAP = {
   47: 'casa-lucas-paez-20-de-junio',
   48: 'casa-del-por-venir-4354-pontevedra',
   49: 'casa-quinta-california-5900-venta',
-  50: 'casa-de-campo-gorostiaga-20-de-junio-alquiler'
+  50: 'casa-de-campo-gorostiaga-20-de-junio-alquiler',
+  51: 'depto-2-ambientes-amoblado-canning-center-alquiler'
 };
 
 /**

@@ -13,6 +13,39 @@ const WPP_ICON_SVG = `<svg width="17" height="17" viewBox="0 0 24 24" fill="curr
 
 const DEFAULT_PROPIEDADES = [
   {
+    "id": 51,
+    "nombre": "Departamento 2 Ambientes Amoblado – Canning Center",
+    "tipo": "Departamento",
+    "precio": 1300000,
+    "ubicacion": "Canning",
+    "direccion": "Canning Center, Canning, Buenos Aires",
+    "superficie": "2 Ambientes (Amoblado + Cochera y Baulera)",
+    "estado": "Excelente",
+    "habitaciones": 1,
+    "banos": 1,
+    "imagenes": [
+      "assets/imagenes/Canning/Alquiler/Canning/wm_limpia_01_1.jpg",
+      "assets/imagenes/Canning/Alquiler/Canning/wm_limpia_02_2.jpg",
+      "assets/imagenes/Canning/Alquiler/Canning/wm_limpia_03_3.jpg",
+      "assets/imagenes/Canning/Alquiler/Canning/wm_limpia_04_4.jpg",
+      "assets/imagenes/Canning/Alquiler/Canning/wm_limpia_05_5.jpg",
+      "assets/imagenes/Canning/Alquiler/Canning/wm_limpia_06_6.jpg",
+      "assets/imagenes/Canning/Alquiler/Canning/wm_limpia_07_7.jpg"
+    ],
+    "video": "",
+    "potencial_inversion": "Alquiler | Departamento 2 Ambientes Amoblado en Canning Center\nPrecio: $ 1.300.000 / mes\n\nViví con el confort y la comodidad que ofrece uno de los complejos más exclusivos de Canning.\nEste moderno departamento de 2 ambientes se entrega totalmente amoblado y equipado. Cuenta con un luminoso living-comedor con cocina integrada, dormitorio con placard, baño completo y balcón con excelente ventilación e iluminación natural. Además, incluye cochera y baulera, aires acondicionados en todos los ambientes y cortinas instaladas.\nCanning Center combina diseño, calidad y una ubicación estratégica, ofreciendo seguridad permanente, piscina climatizada, solárium, dos salones de usos múltiples (SUM), seis ascensores de última generación y un completo paseo comercial con primeras marcas y servicios.\nLa unidad se distingue por sus terminaciones de calidad, con pisos de porcelanato, aberturas de PVC con doble vidrio hermético (DVH) para un excelente aislamiento térmico y acústico, y balcón semicubierto con conexión para parrilla a gas.\n\nIVANA MOLINA & ASOC. BIENES RAÍCES\nMartillera y Corredora Pública – Mat. 1048\nColegio de Martilleros de La Matanza",
+    "renta_estimada": "$ 1.300.000 / mes",
+    "destinos": [
+      "Vivienda",
+      "Alquiler"
+    ],
+    "moneda": "ARS",
+    "operacion": "Alquiler",
+    "apto_credito": false,
+    "google_maps": "Canning Center, Mariano Castex, Canning, Provincia de Buenos Aires, Argentina",
+    "slug": "depto-2-ambientes-amoblado-canning-center-alquiler"
+  },
+  {
     "id": 50,
     "nombre": "Casa de Campo en Alquiler con Pileta – Gorostiaga",
     "tipo": "Casa Quinta",
@@ -1833,7 +1866,8 @@ const PROPERTY_SLUG_MAP = {
   47: 'casa-lucas-paez-20-de-junio',
   48: 'casa-del-por-venir-4354-pontevedra',
   49: 'casa-quinta-california-5900-venta',
-  50: 'casa-de-campo-gorostiaga-20-de-junio-alquiler'
+  50: 'casa-de-campo-gorostiaga-20-de-junio-alquiler',
+  51: 'depto-2-ambientes-amoblado-canning-center-alquiler'
 };
 
 function getPropertySlug(p) {
