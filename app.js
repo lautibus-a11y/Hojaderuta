@@ -13,6 +13,46 @@ const WPP_ICON_SVG = `<svg width="17" height="17" viewBox="0 0 24 24" fill="curr
 
 const DEFAULT_PROPIEDADES = [
   {
+    "id": 53,
+    "nombre": "Local Comercial a Estrenar – De los Franceses 4391",
+    "tipo": "Comercial",
+    "precio": 550000,
+    "ubicacion": "Pontevedra",
+    "direccion": "De los Franceses 4391, Pontevedra, Partido de Merlo, Provincia de Buenos Aires",
+    "superficie": "32 m² aprox. (4 x 8 m)",
+    "estado": "A estrenar",
+    "habitaciones": 1,
+    "banos": 1,
+    "imagenes": [
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_01_WhatsApp_Image_2026-12-11_at_18_12_18.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_02_WhatsApp_Image_2026-12-11_at_18_12_19__1_.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_03_WhatsApp_Image_2026-12-11_at_18_12_19.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_04_WhatsApp_Image_2026-12-11_at_18_12_20__1_.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_05_WhatsApp_Image_2026-12-11_at_18_12_20.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_06_WhatsApp_Image_2026-12-11_at_18_12_21.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_07_WhatsApp_Image_2026-12-11_at_18_12_22.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_08_WhatsApp_Image_2026-12-11_at_18_12_23.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_09_WhatsApp_Image_2026-12-11_at_18_12_24__1_.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_10_WhatsApp_Image_2026-12-11_at_18_12_24.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_11_WhatsApp_Image_2026-12-11_at_18_12_26__1_.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_12_WhatsApp_Image_2026-12-11_at_18_12_26.jpg",
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_13_WhatsApp_Image_2026-12-11_at_18_12_27.jpg"
+    ],
+    "video": "",
+    "potencial_inversion": "LOCAL COMERCIAL EN ALQUILER – PONTEVEDRA, MERLO\nUbicación: De los Franceses 4391, Pontevedra, Partido de Merlo, Provincia de Buenos Aires.\nPrecio: $ 550.000 / mes.\n\nDescripción General:\nExcelente oportunidad comercial en Pontevedra. Se ofrece en alquiler local a estrenar, listo para iniciar actividades comerciales o profesionales sin necesidad de refacciones previas. Su distribución rectangular optimiza cada metro cuadrado disponible, permitiendo una fácil adaptación a múltiples rubros.\n\nCaracterísticas Principales:\n• Superficie total: 32 m² aproximados.\n• Medidas: 4 metros de frente por 8 metros de fondo (aprox.).\n• Estado: A estrenar (sin uso previo).\n• Distribución: Salón principal de planta libre, amplio y luminoso.\n• Sanitarios: 1 baño completo instalado.\n\nCondiciones y Requisitos:\n• Contrato por 2 años (informar el rubro).\n• Aumento: Cuatrimestral regido por IPC con un mínimo del 10 %.\n• Ingreso: Mes de ingreso ($550.000) + Mes de depósito ($550.000) + Mes de honorarios inmobiliarios ($550.000).\n• Garantías: 3 recibos de sueldo que dupliquen mínimamente el valor del alquiler (pedido de informes crediticios a cargo del inquilino), Garantía propietaria (si es vivienda familiar, queda a cargo del inquilino el gasto del acta notarial de inembargabilidad e inejecutabilidad de la vivienda – Ley N° 15.638), o Seguro de Caución.\n\nIVANA MOLINA & ASOCIADOS – BIENES RAÍCES\nMatrícula profesional: 1048 CDMDLM.",
+    "renta_estimada": "$ 550.000 / mes",
+    "destinos": [
+      "Comercial",
+      "Profesional",
+      "Alquiler"
+    ],
+    "moneda": "ARS",
+    "operacion": "Alquiler",
+    "apto_credito": false,
+    "google_maps": "De los Franceses 4391, Pontevedra, Merlo, Provincia de Buenos Aires, Argentina",
+    "slug": "local-comercial-de-los-franceses-4391-pontevedra-alquiler"
+  },
+  {
     "id": 52,
     "nombre": "Local Comercial en Alquiler – Av. Otero 2294",
     "tipo": "Comercial",
@@ -1866,7 +1906,8 @@ const PROPERTY_SLUG_MAP = {
   49: 'casa-quinta-california-5900-venta',
   50: 'casa-de-campo-gorostiaga-20-de-junio-alquiler',
   51: 'depto-2-ambientes-amoblado-canning-center-alquiler',
-  52: 'local-comercial-av-otero-2294-pontevedra-alquiler'
+  52: 'local-comercial-av-otero-2294-pontevedra-alquiler',
+  53: 'local-comercial-de-los-franceses-4391-pontevedra-alquiler'
 };
 
 function getPropertySlug(p) {
