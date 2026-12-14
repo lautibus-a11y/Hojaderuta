@@ -24,12 +24,12 @@ const DEFAULT_PROPIEDADES = [
     "habitaciones": 1,
     "banos": 1,
     "imagenes": [
+      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_01_numero6.jpg",
       "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_01_WhatsApp_Image_2026-12-11_at_18_12_18.jpg",
       "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_02_WhatsApp_Image_2026-12-11_at_18_12_19__1_.jpg",
       "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_03_WhatsApp_Image_2026-12-11_at_18_12_19.jpg",
       "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_04_WhatsApp_Image_2026-12-11_at_18_12_20__1_.jpg",
       "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_05_WhatsApp_Image_2026-12-11_at_18_12_20.jpg",
-      "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_01_numero6.jpg",
       "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_07_WhatsApp_Image_2026-12-11_at_18_12_22.jpg",
       "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_08_WhatsApp_Image_2026-12-11_at_18_12_23.jpg",
       "assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_09_WhatsApp_Image_2026-12-11_at_18_12_24__1_.jpg",

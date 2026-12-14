@@ -2692,7 +2692,7 @@ function generateHtmlPage(prop, slug, pdfContent) {
     <section class="req-hero glass-panel">
       <div class="req-hero-grid">
         <div class="req-hero-media">
-          <img src="../assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_01_WhatsApp_Image_2026-12-11_at_18_12_18.jpg" alt="Local Comercial a Estrenar – De los Franceses 4391, Pontevedra" class="req-hero-img">
+          <img src="../assets/imagenes/pontevedra/Alquiler/DeLosFranceses../wm_limpia_01_numero6.jpg" alt="Local Comercial a Estrenar – De los Franceses 4391, Pontevedra" class="req-hero-img">
           <div class="req-hero-badges">
             <span class="card-badge-operacion op-alquiler">Alquiler Comercial</span>
             <span class="card-badge-tipo">A Estrenar</span>
