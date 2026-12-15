@@ -71,7 +71,8 @@ const SLUG_MAP = {
   50: 'casa-de-campo-gorostiaga-20-de-junio-alquiler',
   51: 'depto-2-ambientes-amoblado-canning-center-alquiler',
   52: 'local-comercial-av-otero-2294-pontevedra-alquiler',
-  53: 'local-comercial-de-los-franceses-4391-pontevedra-alquiler'
+  53: 'local-comercial-de-los-franceses-4391-pontevedra-alquiler',
+  54: 'casa-esquina-de-los-espanoles-y-tacuari-pontevedra-venta'
 };
 
 /**
