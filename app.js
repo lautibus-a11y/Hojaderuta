@@ -13,6 +13,41 @@ const WPP_ICON_SVG = `<svg width="17" height="17" viewBox="0 0 24 24" fill="curr
 
 const DEFAULT_PROPIEDADES = [
   {
+    "id": 56,
+    "nombre": "Terreno en Venta – De Valparaíso (Pontevedra)",
+    "tipo": "Lote",
+    "precio": 20000,
+    "ubicacion": "Pontevedra",
+    "direccion": "De Valparaíso (entre Av. Otero y Muñiz), Pontevedra, Merlo",
+    "superficie": "330 m² (11,03 x 31 m)",
+    "estado": "Bueno",
+    "habitaciones": 0,
+    "banos": 0,
+    "imagenes": [
+      "assets/imagenes/pontevedra/venta/Delvalparaiso.../wm_limpia_01_1.jpg",
+      "assets/imagenes/pontevedra/venta/Delvalparaiso.../wm_limpia_02_2.jpg",
+      "assets/imagenes/pontevedra/venta/Delvalparaiso.../wm_limpia_03_3.jpg",
+      "assets/imagenes/pontevedra/venta/Delvalparaiso.../wm_limpia_04_4.jpg",
+      "assets/imagenes/pontevedra/venta/Delvalparaiso.../wm_limpia_05_5.jpg",
+      "assets/imagenes/pontevedra/venta/Delvalparaiso.../wm_limpia_06_6.jpg",
+      "assets/imagenes/pontevedra/venta/Delvalparaiso.../wm_limpia_07_7.jpg",
+      "assets/imagenes/pontevedra/venta/Delvalparaiso.../wm_limpia_08_8.jpg",
+      "assets/imagenes/pontevedra/venta/Delvalparaiso.../wm_limpia_09_9.jpg"
+    ],
+    "video": "",
+    "potencial_inversion": "TERRENO EN VENTA – PONTEVEDRA\nUbicación: Calle De Valparaíso, entre Avenida Otero y Muñiz, Pontevedra, Partido de Merlo.\nValor de venta: USD 20.000.\n\nSe ofrece a la venta excelente lote de terreno ubicado sobre la calle De Valparaíso, entre Avenida Otero y Muñiz, en la ciudad de Pontevedra, partido de Merlo. La propiedad cuenta con una ubicación estratégica de fácil acceso y conectividad dentro de la zona.\n\nEl lote dispone de medidas regulares de 11,03 metros de frente por 31 metros de fondo, conformando una superficie total de 330 metros cuadrados. Por sus dimensiones y entorno, representa una alternativa ideal tanto para el desarrollo de vivienda permanente como para proyecto de inversión.\n\nIVANA MOLINA & ASOCIADOS – BIENES RAÍCES\nMatrícula profesional: 1048 CDMDLM.",
+    "renta_estimada": "",
+    "destinos": [
+      "Vivienda",
+      "Inversión"
+    ],
+    "moneda": "USD",
+    "operacion": "Venta",
+    "apto_credito": false,
+    "google_maps": "De Valparaiso y Avenida Otero, Pontevedra, Merlo, Provincia de Buenos Aires, Argentina",
+    "slug": "terreno-de-valparaiso-pontevedra-venta"
+  },
+  {
     "id": 55,
     "nombre": "Casa en Alquiler – De la Amistad (Pontevedra)",
     "tipo": "Casa Quinta",
@@ -2014,7 +2049,8 @@ const PROPERTY_SLUG_MAP = {
   52: 'local-comercial-av-otero-2294-pontevedra-alquiler',
   53: 'local-comercial-de-los-franceses-4391-pontevedra-alquiler',
   54: 'casa-esquina-de-los-espanoles-y-tacuari-pontevedra-venta',
-  55: 'casa-de-la-amistad-pontevedra-alquiler'
+  55: 'casa-de-la-amistad-pontevedra-alquiler',
+  56: 'terreno-de-valparaiso-pontevedra-venta'
 };
 
 function getPropertySlug(p) {

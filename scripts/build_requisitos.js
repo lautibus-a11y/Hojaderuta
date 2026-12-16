@@ -73,7 +73,8 @@ const SLUG_MAP = {
   52: 'local-comercial-av-otero-2294-pontevedra-alquiler',
   53: 'local-comercial-de-los-franceses-4391-pontevedra-alquiler',
   54: 'casa-esquina-de-los-espanoles-y-tacuari-pontevedra-venta',
-  55: 'casa-de-la-amistad-pontevedra-alquiler'
+  55: 'casa-de-la-amistad-pontevedra-alquiler',
+  56: 'terreno-de-valparaiso-pontevedra-venta'
 };
 
 /**
