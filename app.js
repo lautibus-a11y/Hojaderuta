@@ -13,6 +13,68 @@ const WPP_ICON_SVG = `<svg width="17" height="17" viewBox="0 0 24 24" fill="curr
 
 const DEFAULT_PROPIEDADES = [
   {
+    "id": 57,
+    "nombre": "Casa Quinta en Venta – Cevallos 1374",
+    "tipo": "Casa Quinta",
+    "precio": 75000,
+    "ubicacion": "20 de Junio",
+    "direccion": "Cevallos 1374, 20 de Junio, La Matanza",
+    "superficie": "395 m² (80 m² cub.)",
+    "estado": "Muy Bueno",
+    "habitaciones": 3,
+    "banos": 2,
+    "imagenes": [
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_36_PORTADA.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_01_1.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_02_2.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_03_3.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_04_4.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_05_5.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_06_6.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_07_7.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_08_8.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_09_9.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_10_10.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_11_11.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_12_12.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_13_13.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_14_14.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_15_15.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_16_16.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_17_17.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_18_18.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_19_19.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_20_20.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_21_21.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_22_22.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_23_23.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_24_24.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_25_25.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_26_26.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_27_27.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_28_28.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_29_29.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_30_30.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_31_31.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_32_32.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_33_33.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_34_34.jpg",
+      "assets/imagenes/20-de-junio/venta/Cevallos../wm_limpia_35_35.jpg"
+    ],
+    "video": "",
+    "potencial_inversion": "CASA QUINTA EN VENTA – 20 DE JUNIO (395 m²)\nUbicación: Cevallos 1374, 20 de Junio, La Matanza.\nValor de venta: USD 75.000.\n\nCasa quinta en venta desarrollada sobre un lote de 395 m² con 80 m² cubiertos, ubicada a escasos metros del asfalto en un entorno tranquilo y de fácil acceso.\n\nEn su interior ofrece un ambiente integrado en L de cocina, comedor y living con techos de madera de pino, tres dormitorios y un baño completo. Al frente presenta una galería semicubierta y en el sector posterior cuenta con piscina de fibra de vidrio de 6 x 3 metros aproximadamente.\n\nDispone además de un quincho cerrado de 10 x 3,20 metros con función de cochera cubierta, equipado con baño auxiliar y mesada con bacha. Equipada con bomba sumergible, resulta apta tanto para vivienda permanente como para uso recreativo de fin de semana.\n\nCaracterísticas principales:\n• Superficie total: 395 m² (terreno regular) | Superficie cubierta: 80 m²\n• 4 ambientes: living, comedor, cocina integrada, 3 dormitorios y 2 baños (principal + auxiliar en quincho)\n• Quincho cerrado / cochera cubierta (10 x 3,20 m) con mesada y bacha\n• Piscina de fibra de vidrio (6 x 3 m aprox.), parrilla, patio y galería semicubierta\n• Antigüedad: 5 años | Acceso por ripio\n• Servicios y confort: energía eléctrica, acceso a Internet, aire acondicionado y bomba sumergible\n\nIVANA MOLINA & ASOCIADOS – BIENES RAÍCES\nMatrícula profesional: 1048 CDMDLM.",
+    "renta_estimada": "",
+    "destinos": [
+      "Vivienda",
+      "Inversión"
+    ],
+    "moneda": "USD",
+    "operacion": "Venta",
+    "apto_credito": false,
+    "google_maps": "Cevallos 1374, 20 de Junio, La Matanza, Provincia de Buenos Aires, Argentina",
+    "slug": "casa-quinta-cevallos-1374-20-de-junio-venta"
+  },
+  {
     "id": 56,
     "nombre": "Terreno en Venta – De Valparaíso (Pontevedra)",
     "tipo": "Lote",
@@ -2050,7 +2112,8 @@ const PROPERTY_SLUG_MAP = {
   53: 'local-comercial-de-los-franceses-4391-pontevedra-alquiler',
   54: 'casa-esquina-de-los-espanoles-y-tacuari-pontevedra-venta',
   55: 'casa-de-la-amistad-pontevedra-alquiler',
-  56: 'terreno-de-valparaiso-pontevedra-venta'
+  56: 'terreno-de-valparaiso-pontevedra-venta',
+  57: 'casa-quinta-cevallos-1374-20-de-junio-venta'
 };
 
 function getPropertySlug(p) {

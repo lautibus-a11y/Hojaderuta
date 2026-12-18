@@ -74,7 +74,8 @@ const SLUG_MAP = {
   53: 'local-comercial-de-los-franceses-4391-pontevedra-alquiler',
   54: 'casa-esquina-de-los-espanoles-y-tacuari-pontevedra-venta',
   55: 'casa-de-la-amistad-pontevedra-alquiler',
-  56: 'terreno-de-valparaiso-pontevedra-venta'
+  56: 'terreno-de-valparaiso-pontevedra-venta',
+  57: 'casa-quinta-cevallos-1374-20-de-junio-venta'
 };
 
 /**
