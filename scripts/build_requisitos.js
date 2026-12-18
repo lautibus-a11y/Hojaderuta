@@ -1799,7 +1799,7 @@ function generateHtmlPage(prop, slug, pdfContent) {
     <section class="req-hero glass-panel">
       <div class="req-hero-grid">
         <div class="req-hero-media">
-          <img src="../assets/imagenes/20-de-junio/alquiler/Gorostiaga --/Gorostiaga --_limpia_13_PORTADA.jpg" alt="Casa de Campo en Alquiler con Pileta – Gorostiaga" class="req-hero-img">
+          <img src="../assets/imagenes/20-de-junio/alquiler/Gorostiaga Nuevas Fotos...../Gorostiaga Nuevas Fotos_limpia_26_PORTADA.jpg" alt="Casa de Campo en Alquiler con Pileta – Gorostiaga" class="req-hero-img">
           <div class="req-hero-badges">
             <span class="card-badge-operacion op-alquiler">Alquiler Permanente</span>
             <span class="card-badge-tipo">Casa de Campo</span>
