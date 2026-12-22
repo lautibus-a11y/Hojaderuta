@@ -378,45 +378,6 @@ const DEFAULT_PROPIEDADES = [
     "slug": "casa-de-campo-gorostiaga-20-de-junio-alquiler"
   },
   {
-    "id": 1,
-    "nombre": "Casa Quinta en Venta – Ejército de los Andes",
-    "tipo": "Casa Quinta",
-    "precio": 160000,
-    "ubicacion": "20 de Junio",
-    "direccion": "Ejército de los Andes, entre 33 Orientales y Carhué, 20 de Junio",
-    "superficie": "3.109 m² (120 m² cub.)",
-    "estado": "Bueno",
-    "habitaciones": 2,
-    "banos": 2,
-    "imagenes": [
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_1.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_2.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_3.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_4.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_5.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_6.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_7.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_8.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_9.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_10.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_11.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_12.webp",
-      "assets/imagenes/20-de-junio/venta/ejercito-de-los-andes-1/ejercito-de-los-andes_13.webp"
-    ],
-    "video": "",
-    "potencial_inversion": "Casa quinta en venta en 20 de Junio – La Matanza\nPrecio: USD 160.000\n\nSe vende casa quinta ubicada sobre la calle Ejército de los Andes, entre 33 Orientales y Carhué, en la localidad de 20 de Junio, partido de La Matanza. Se encuentra en una zona residencial tranquila, a aproximadamente una hora de CABA por Acceso Oeste.\n\nLa propiedad cuenta con un amplio terreno de 3.109 m², con 37,50 metros de frente por 82,92 metros de fondo, rodeado de arboleda añosa y con pileta, ideal para disfrutar del aire libre, compartir momentos en familia y descansar en un entorno natural.\n\nLa vivienda principal tiene 120 m² cubiertos, con una construcción sólida, techos altos y cubierta exterior de tejas. Su distribución incluye living, comedor, cocina, dos dormitorios y baño completo.\n\nAdemás, dispone de un quincho independiente con baño propio y cuarto de guardado, ideal para reuniones, encuentros familiares y momentos con amigos.\n\nUna excelente oportunidad para quienes buscan amplitud, espacios verdes y tranquilidad, sin alejarse demasiado de la ciudad.\n\nIvana Molina – Bienes Raíces y Asociados\nMatrícula profesional N.º 1048.\n\n*Aviso: El video fue generado con inteligencia artificial con fines ilustrativos. Las imágenes pueden no representar fielmente las características reales de la propiedad.",
-    "renta_estimada": "Consultar",
-    "destinos": [
-      "Vivienda",
-      "Inversión"
-    ],
-    "moneda": "USD",
-    "operacion": "Venta",
-    "apto_credito": false,
-    "google_maps": "Ejercito De Los Andes 498, B1786 20 De Junio, La Matanza, Provincia De Buenos Aires, Argentina",
-    "slug": "casa-quinta-ejercito-de-los-andes-venta"
-  },
-  {
     "id": 49,
     "nombre": "Casa Quinta en Venta – California 5900",
     "tipo": "Casa Quinta",
