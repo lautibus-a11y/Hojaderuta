@@ -760,7 +760,7 @@ const DEFAULT_PROPIEDADES = [
     "ubicacion": "Marcos Paz",
     "direccion": "Rubén Durero 290 (entre Berni y Toulouse), Marcos Paz",
     "superficie": "Parque con piscina 4x8 m",
-    "estado": "Excelente",
+    "estado": "Reservada",
     "habitaciones": 2,
     "banos": 1,
     "imagenes": [
